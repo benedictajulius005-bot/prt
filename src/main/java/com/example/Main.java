@@ -2,15 +2,18 @@ package com.example;
 
 public class Main {
     public static void main(String[] args) {
-        methodA();
-        methodB();
+       System.out.println(methodA() + methodC() + methodB());
     }
 
-    public static void methodA() {
-        System.out.println("Hello!");
+    public static String methodA() {
+        return "Hello, ";
     }
 
-    public static void methodB() {
-        System.out.println("Benedicta!");
+    public static String methodB() {
+        return "Benedicta!";
+    }
+
+    public static String methodC() {
+        return "Nnakwana ";
     }
 }
