@@ -7,7 +7,7 @@ public class Main {
     }
 
     public static void methodA() {
-        System.out.println("Hello from Method A!");
+        System.out.println("Hello!");
     }
 
     public static void methodB() {
