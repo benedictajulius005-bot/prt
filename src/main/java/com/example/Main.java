@@ -11,6 +11,6 @@ public class Main {
     }
 
     public static void methodB() {
-        System.out.println("Hello from Method B!");
+        System.out.println("Benedicta!");
     }
 }
